@@ -1,0 +1,39 @@
+.playfair {
+      font-family: "Playfair Display", serif;
+      font-optical-sizing: auto;
+      font-style: normal;
+}
+
+
+.roboto {
+      font-family: "Roboto", sans-serif;
+      font-optical-sizing: auto;
+      font-style: normal;
+      font-variation-settings:
+            "wdth" 100;
+}
+
+@keyframes scroll {
+      0% {
+            transform: translateX(0);
+      }
+
+      100% {
+            transform: translateX(-50%);
+      }
+}
+
+.animate-scroll {
+      animation: scroll 20s linear infinite;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+      body {
+            overflow-x: hidden;
+      }
+
+      .animate-scroll {
+            animation: scroll 15s linear infinite;
+      }
+}
